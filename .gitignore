@@ -7,9 +7,3 @@ env/
 *.log
 .DS_Store
 Thumbs.db
-
-data/processed/*
-results/tables/*
-results/figures/*
-!results/tables/.gitkeep
-!results/figures/.gitkeep
